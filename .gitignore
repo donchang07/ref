@@ -1,0 +1,11 @@
+node_modules/
+app/node_modules/
+app/db/*.db
+app/db/*.db-wal
+app/db/*.db-shm
+*.log
+__pycache__/
+
+node_modules/
+web-demo/*.html
+web-demo/demo-check.png

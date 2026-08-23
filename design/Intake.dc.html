@@ -1,0 +1,172 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+  <style>
+    body { margin: 0; font-family: "Noto Sans KR", system-ui, sans-serif; background: #f4f6f9; color: #16202e; }
+    a { color: #0b3fa8; text-decoration: none; } a:hover { color: #1f6feb; }
+  </style>
+</helmet>
+
+<div style="width: 1440px; min-height: 980px; background: #f4f6f9; display: flex; flex-direction: column;">
+
+  <div style="height: 32px; background: #061a33; display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 0 36px;">
+    <span style="color: #9fb4cc; font-size: 12px;">헥토파이낸셜 서비스운영</span>
+    <span style="color: #9fb4cc; font-size: 12px;">|</span>
+    <span style="color: #ffffff; font-size: 12px;">김운영 (서비스운영 담당)</span>
+  </div>
+
+  <div style="height: 64px; background: #0a2240; display: flex; align-items: center; padding: 0 36px; gap: 44px;">
+    <div style="display: flex; align-items: baseline; gap: 10px;">
+      <span style="color: #ffffff; font-size: 22px; font-weight: 900; letter-spacing: -.02em;">hecto</span>
+      <span style="color: #6f9ad6; font-size: 13px; font-weight: 500;">결제 장애 대응</span>
+    </div>
+    <div style="display: flex; gap: 30px; align-items: center;">
+      <span style="color: #c3d3e6; font-size: 14px; padding: 20px 0 17px;">신고 목록</span>
+      <span style="color: #ffffff; font-size: 14px; font-weight: 700; border-bottom: 3px solid #1f6feb; padding: 20px 0 17px;">신고 접수</span>
+      <span style="color: #c3d3e6; font-size: 14px; padding: 20px 0 17px;">지표</span>
+      <span style="color: #c3d3e6; font-size: 14px; padding: 20px 0 17px;">감사 기록</span>
+    </div>
+  </div>
+
+  <div style="background: #ffffff; border-bottom: 1px solid #d7dde5; padding: 22px 36px 18px; display: flex; flex-direction: column; gap: 6px;">
+    <span style="font-size: 12px; color: #6b7a8d;">SCR-F01-02</span>
+    <span style="font-size: 24px; font-weight: 700; color: #0a2240; letter-spacing: -.02em;">신고 접수</span>
+  </div>
+
+  <div style="padding: 20px 36px 36px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start;">
+
+    <!-- LEFT: input -->
+    <div style="background: #ffffff; border: 1px solid #d7dde5; border-radius: 2px; display: flex; flex-direction: column;">
+      <div style="border-bottom: 1px solid #d7dde5; padding: 14px 20px; background: #fbfcfe;">
+        <span style="font-size: 14px; font-weight: 700; color: #0a2240;">신고 내용</span>
+        <span style="font-size: 12px; color: #6b7a8d; margin-left: 8px;">* 는 필수</span>
+      </div>
+
+      <div style="padding: 20px; display: flex; flex-direction: column; gap: 16px;">
+
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
+          <div style="display: flex; flex-direction: column; gap: 6px;">
+            <span style="font-size: 12px; font-weight: 700; color: #33445a;">가맹점 코드 <span style="color: #c8102e;">*</span></span>
+            <div style="height: 38px; border: 1px solid #b8c3d1; display: flex; align-items: center; justify-content: space-between; padding: 0 10px; background: #fff;">
+              <span style="font-size: 13px; color: #16202e;">H1002 · 스마트마켓</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6b7a8d" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px;">
+            <span style="font-size: 12px; font-weight: 700; color: #33445a;">접수 경로 <span style="color: #c8102e;">*</span></span>
+            <div style="display: flex; gap: 6px;">
+              <span style="flex-grow: 1; text-align: center; height: 38px; line-height: 36px; border: 1px solid #0b3fa8; background: #eaf1fb; color: #0b3fa8; font-size: 12px; font-weight: 700;">전화</span>
+              <span style="flex-grow: 1; text-align: center; height: 38px; line-height: 36px; border: 1px solid #b8c3d1; color: #46566b; font-size: 12px;">메일</span>
+              <span style="flex-grow: 1; text-align: center; height: 38px; line-height: 36px; border: 1px solid #b8c3d1; color: #46566b; font-size: 12px;">챗</span>
+              <span style="flex-grow: 1; text-align: center; height: 38px; line-height: 36px; border: 1px solid #b8c3d1; color: #46566b; font-size: 12px;">알람</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 6px;">
+          <span style="font-size: 12px; font-weight: 700; color: #33445a;">거래ID <span style="color: #6b7a8d; font-weight: 400;">— 입력하면 결제 로그를 자동 조회합니다</span></span>
+          <div style="display: flex; gap: 8px;">
+            <div style="flex-grow: 1; height: 38px; border: 1px solid #1f6feb; box-shadow: 0 0 0 3px rgba(31,111,235,.14); display: flex; align-items: center; padding: 0 10px; background: #fff;">
+              <span style="font-size: 13px; font-family: ui-monospace, monospace;">TX20260823A00417</span>
+            </div>
+            <span style="height: 38px; line-height: 38px; background: #0a2240; color: #fff; padding: 0 20px; font-size: 13px; font-weight: 700;">거래 조회</span>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
+          <div style="display: flex; flex-direction: column; gap: 6px;">
+            <span style="font-size: 12px; font-weight: 700; color: #33445a;">증상 <span style="color: #c8102e;">*</span></span>
+            <div style="height: 38px; border: 1px solid #b8c3d1; display: flex; align-items: center; justify-content: space-between; padding: 0 10px; background: #fff;">
+              <span style="font-size: 13px;">결제 실패</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6b7a8d" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px;">
+            <span style="font-size: 12px; font-weight: 700; color: #33445a;">영향 범위 <span style="color: #c8102e;">*</span></span>
+            <div style="height: 38px; border: 1px solid #b8c3d1; display: flex; align-items: center; justify-content: space-between; padding: 0 10px; background: #fff;">
+              <span style="font-size: 13px;">특정 가맹점 전체</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#6b7a8d" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 6px;">
+          <span style="font-size: 12px; font-weight: 700; color: #33445a;">증상 상세 <span style="color: #6b7a8d; font-weight: 400;">— 최대 500자, 증상이 기타면 필수</span></span>
+          <div style="min-height: 84px; border: 1px solid #b8c3d1; padding: 10px; background: #fff; font-size: 13px; line-height: 1.6; color: #16202e;">14시 30분경부터 카드 결제 시 승인 대기 후 실패로 떨어진다는 문의. 동일 카드사에서만 발생한다고 함.</div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 6px;">
+          <span style="font-size: 12px; font-weight: 700; color: #33445a;">연락처 <span style="color: #6b7a8d; font-weight: 400;">— 개인정보. 이 화면에서만 표시됩니다</span></span>
+          <div style="height: 38px; border: 1px solid #b8c3d1; display: flex; align-items: center; padding: 0 10px; background: #fff; font-size: 13px;">스마트마켓 운영팀 최담당 02-000-0000</div>
+        </div>
+
+      </div>
+
+      <div style="border-top: 1px solid #d7dde5; background: #fbfcfe; padding: 14px 20px; display: flex; justify-content: flex-end; gap: 8px;">
+        <span style="height: 38px; line-height: 36px; border: 1px solid #b8c3d1; color: #46566b; padding: 0 20px; font-size: 13px; background: #fff;">취소</span>
+        <span style="height: 38px; line-height: 38px; background: #0b3fa8; color: #fff; padding: 0 24px; font-size: 13px; font-weight: 700;">신규 접수</span>
+      </div>
+    </div>
+
+    <!-- RIGHT: lookup result -->
+    <div style="display: flex; flex-direction: column; gap: 16px;">
+
+      <div style="background: #ffffff; border: 1px solid #d7dde5; border-radius: 2px;">
+        <div style="border-bottom: 1px solid #d7dde5; padding: 14px 20px; background: #fbfcfe; display: flex; justify-content: space-between; align-items: center;">
+          <span style="font-size: 14px; font-weight: 700; color: #0a2240;">자동 조회 결과</span>
+          <span style="font-size: 11px; color: #0f7b4f; background: #e7f4ee; padding: 3px 8px; font-weight: 700;">결제 로그 정상</span>
+        </div>
+        <div style="padding: 4px 20px 18px;">
+          <div style="display: grid; grid-template-columns: 92px minmax(0, 1fr); border-bottom: 1px solid #eef1f5;">
+            <div style="padding: 12px 0; font-size: 12px; color: #6b7a8d;">응답코드</div>
+            <div style="padding: 12px 0; font-size: 14px; font-weight: 700; font-family: ui-monospace, monospace; color: #c8102e;">E4102 <span style="font-family: 'Noto Sans KR', sans-serif; font-weight: 500; font-size: 13px; color: #46566b;">승인 응답 시간 초과</span></div>
+          </div>
+          <div style="display: grid; grid-template-columns: 92px minmax(0, 1fr); border-bottom: 1px solid #eef1f5;">
+            <div style="padding: 12px 0; font-size: 12px; color: #6b7a8d;">처리 시각</div>
+            <div style="padding: 12px 0; font-size: 13px;">2026-08-23 14:31:07</div>
+          </div>
+          <div style="display: grid; grid-template-columns: 92px minmax(0, 1fr); border-bottom: 1px solid #eef1f5;">
+            <div style="padding: 12px 0; font-size: 12px; color: #6b7a8d;">결제 수단</div>
+            <div style="padding: 12px 0; font-size: 13px;">신용카드 (국내)</div>
+          </div>
+          <div style="display: grid; grid-template-columns: 92px minmax(0, 1fr);">
+            <div style="padding: 12px 0; font-size: 12px; color: #6b7a8d;">금액</div>
+            <div style="padding: 12px 0; font-size: 13px; font-weight: 700;">54,000 원</div>
+          </div>
+          <div style="margin-top: 10px; padding: 9px 12px; background: #f4f6f9; border-left: 3px solid #b8c3d1; font-size: 11px; color: #6b7a8d; line-height: 1.6;">조회한 거래ID · 조회자 · 시각이 감사 기록에 남습니다.</div>
+        </div>
+      </div>
+
+      <div style="background: #ffffff; border: 1px solid #0b3fa8; border-radius: 2px;">
+        <div style="border-bottom: 1px solid #cfdcef; padding: 14px 20px; background: #eaf1fb;">
+          <span style="font-size: 14px; font-weight: 700; color: #0b3fa8;">유사 진행 장애 — 같은 응답코드로 조사 중</span>
+        </div>
+        <div style="padding: 18px 20px; display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <span style="background: #c8102e; color: #fff; font-size: 10px; font-weight: 700; padding: 2px 6px;">중대</span>
+              <span style="font-size: 14px; font-weight: 700; color: #0a2240;">INC-20260823-004</span>
+              <span style="font-size: 12px; color: #6b7a8d;">14:18 발생 · 9건 묶임 · 12개 가맹점</span>
+            </div>
+            <span style="font-size: 13px; color: #33445a; line-height: 1.6;">카드 승인 응답 지연 후 실패 반복 — 매입사 회선 지연으로 추정, 김운영 조사 중</span>
+          </div>
+          <div style="display: flex; gap: 8px;">
+            <span style="height: 38px; line-height: 38px; background: #0b3fa8; color: #fff; padding: 0 20px; font-size: 13px; font-weight: 700;">기존 장애에 붙이기</span>
+            <span style="height: 38px; line-height: 36px; border: 1px solid #b8c3d1; color: #46566b; padding: 0 16px; font-size: 13px; background: #fff;">장애 상세 보기</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>
