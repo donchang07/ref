@@ -19,7 +19,21 @@ export function report(title) {
   return results.fail === 0;
 }
 
+/** DEMO_HTML 이 설정되면 실서버 대신 브라우저 데모 번들을 서빙한다 (같은 E2E 를 두 형태에 돌리기 위함) */
+async function startDemoServer() {
+  const { createServer } = await import('node:http');
+  const { readFileSync } = await import('node:fs');
+  const html = readFileSync(process.env.DEMO_HTML);
+  const server = createServer((_, res) => {
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(html);
+  });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  return { base: `http://127.0.0.1:${server.address().port}`, async stop() { server.close(); } };
+}
+
 export async function startTestServer() {
+  if (process.env.DEMO_HTML) return startDemoServer();
   const dir = mkdtempSync(join(tmpdir(), 'hf-test-'));
   process.env.HECTO_DB = join(dir, 'test.db');
   const { start } = await import('../server/index.js');
