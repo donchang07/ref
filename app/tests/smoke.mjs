@@ -1,0 +1,25 @@
+import { chromium } from 'playwright';
+const BASE = process.env.BASE || 'http://127.0.0.1:3200';
+const errors = [];
+const browser = await chromium.launch();
+const page = await browser.newPage();
+page.on('console', (m) => { if (m.type() === 'error') errors.push(`console: ${m.text()}`); });
+page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
+await page.goto(BASE);
+await page.waitForSelector('.login-card', { timeout: 10000 });
+await page.selectOption('.login-card select', 'ops1');
+await page.click('.login-card button');
+await page.waitForSelector('table.hf tbody tr', { timeout: 10000 });
+console.log('LIST rows =', await page.locator('table.hf tbody tr').count());
+await page.click('table.hf tbody tr:first-child');
+await page.waitForSelector('#inc-head h1', { timeout: 10000 });
+console.log('DETAIL =', await page.locator('#inc-head h1').innerText());
+await page.click('.hf-nav button:nth-child(2)');
+await page.waitForSelector('#merchant-list', { state: 'attached', timeout: 10000 });
+console.log('INTAKE ok');
+await page.click('.hf-nav button:nth-child(3)');
+await page.waitForSelector('.tile', { timeout: 10000 });
+console.log('KPI tiles =', await page.locator('.tile').count());
+await browser.close();
+if (errors.length) { console.log('--- JS ERRORS ---'); errors.forEach((e) => console.log(e)); process.exit(1); }
+console.log('SMOKE OK — no console/page errors');

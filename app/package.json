@@ -1,0 +1,16 @@
+{
+  "name": "hecto-incident",
+  "version": "1.0.0",
+  "private": true,
+  "description": "헥토파이낸셜 결제 장애 신고와 대응 이력 (데모)",
+  "type": "module",
+  "engines": { "node": ">=22.5.0" },
+  "scripts": {
+    "start": "node server/index.js",
+    "reset": "node scripts/reset-db.mjs",
+    "test": "node tests/run-all.mjs",
+    "test:l1": "node tests/l1-api.mjs",
+    "test:l2": "node tests/l2-ui.mjs",
+    "test:l3": "node tests/l3-e2e.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "x": 0, "y": 0, "w": 1440, "h": 980, "title": "SCR-F01-01 신고 목록" },
+    { "file": "Intake.dc.html", "x": 1560, "y": 0, "w": 1440, "h": 980, "title": "SCR-F01-02 신고 접수" },
+    { "file": "Investigate.dc.html", "x": 3120, "y": 0, "w": 1440, "h": 1120, "title": "SCR-F01-03 조사와 조치" }
+  ],
+  "annotations": [
+    { "id": "brief", "x": 0, "y": -180, "w": 520, "text": "헥토파이낸셜 결제 장애 대응 — 화면 3종\n네이비 GNB / 블루 액센트 / 표 중심 / 2px 라운드\n본문 Noto Sans KR. 목표: 1차 회신 42분 → 12분" },
+    { "id": "rule-ai", "x": 3120, "y": -180, "w": 460, "text": "업무 규칙: AI 추정 원인은 확정 원인의 기본값으로 넣지 않는다.\n조치 내용 없이는 종결 버튼이 활성화되지 않는다." }
+  ],
+  "launch": { "view": "canvas" }
+}

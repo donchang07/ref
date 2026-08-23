@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "features": {
+    "payment-incident": {
+      "phase": "completed",
+      "matchRate": 100,
+      "iterationCount": 1,
+      "qaStatus": "PASS",
+      "tests": { "l1": 76, "l2": 44, "l3": 23, "total": 143, "failed": 0 },
+      "gateThreshold": 95,
+      "startedAt": "2026-08-23",
+      "completedAt": "2026-08-23",
+      "docs": {
+        "prd": "docs/00-pm/payment-incident.prd.md",
+        "plan": "docs/01-plan/features/payment-incident.plan.md",
+        "design": "docs/02-design/features/payment-incident.design.md",
+        "analysis": "docs/03-analysis/payment-incident.analysis.md",
+        "qa": "docs/05-qa/payment-incident.qa-report.md",
+        "report": "docs/04-report/payment-incident.report.md"
+      }
+    }
+  }
+}
